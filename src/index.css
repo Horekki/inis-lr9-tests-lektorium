@@ -1,0 +1,10 @@
+/* Минимальный сброс: остальное даёт MUI CssBaseline и theme */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
